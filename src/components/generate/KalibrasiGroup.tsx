@@ -23,6 +23,7 @@ const larutanCod = [
 ];
 const larutanTss = [
   { value: "aquadest", label: "Aquadest" },
+  { value: "20", label: "20 mg/L" },
   { value: "30", label: "30 mg/L" },
   { value: "40", label: "40 mg/L" },
   { value: "50", label: "50 mg/L" },
